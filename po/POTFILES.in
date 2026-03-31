@@ -1,0 +1,3 @@
+panel-plugin/plugin.c
+panel-plugin/appearance.c
+panel-plugin/lightdark.desktop.in

@@ -1,0 +1,72 @@
+# Polish translations for xfce4-lightdark-plugin.
+# This file is distributed under the same license as the project.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce4-lightdark-plugin 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-30 00:00+0000\n"
+"PO-Revision-Date: 2026-03-30 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Polish\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: panel-plugin/plugin.c
+msgid "Appearance backend unavailable"
+msgstr "Backend wyglądu jest niedostępny"
+
+#: panel-plugin/plugin.c panel-plugin/lightdark.desktop.in
+msgid "Light/Dark Toggle"
+msgstr "Przełącznik jasny/ciemny"
+
+#: panel-plugin/plugin.c
+msgid "Light GTK theme"
+msgstr "Jasny motyw GTK"
+
+#: panel-plugin/plugin.c
+msgid "Light icon theme"
+msgstr "Jasny motyw ikon"
+
+#: panel-plugin/plugin.c
+msgid "Light xfwm theme"
+msgstr "Jasny motyw xfwm"
+
+#: panel-plugin/plugin.c
+msgid "Dark GTK theme"
+msgstr "Ciemny motyw GTK"
+
+#: panel-plugin/plugin.c
+msgid "Dark icon theme"
+msgstr "Ciemny motyw ikon"
+
+#: panel-plugin/plugin.c
+msgid "Dark xfwm theme"
+msgstr "Ciemny motyw xfwm"
+
+#: panel-plugin/plugin.c
+msgid "_Cancel"
+msgstr "_Anuluj"
+
+#: panel-plugin/plugin.c
+msgid "_Save"
+msgstr "_Zapisz"
+
+#: panel-plugin/plugin.c panel-plugin/lightdark.desktop.in
+msgid "Toggle between light and dark Xfce appearance profiles"
+msgstr "Przełączanie między jasnym i ciemnym profilem wyglądu Xfce"
+
+#: panel-plugin/plugin.c
+msgid "Toggle between light and dark Xfce appearance profiles."
+msgstr "Przełącza między jasnym i ciemnym profilem wyglądu Xfce."
+
+#: panel-plugin/appearance.c
+msgid "Appearance: Dark"
+msgstr "Wygląd: Ciemny"
+
+#: panel-plugin/appearance.c
+msgid "Appearance: Light"
+msgstr "Wygląd: Jasny"

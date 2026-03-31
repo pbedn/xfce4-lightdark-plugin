@@ -1,0 +1,10 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Light/Dark Toggle
+Comment=Toggle between light and dark Xfce appearance profiles
+Icon=preferences-desktop-theme
+X-XFCE-Module=lightdark
+X-XFCE-Internal=false
+X-XFCE-Unique=false
+X-XFCE-API=2.0

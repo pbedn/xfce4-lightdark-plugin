@@ -1,0 +1,6 @@
+0.1.0
+=====
+- Initial public version of the Light/Dark Toggle panel plugin.
+- Added a panel button that toggles between light and dark appearance profiles.
+- Added `xfconf` integration for GTK theme, icon theme, and xfwm theme changes.
+- Added a plugin preferences dialog for configuring profile theme names.
