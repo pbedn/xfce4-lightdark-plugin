@@ -52,19 +52,3 @@ After installation:
 4. Open the plugin properties dialog to change the GTK, icon, and xfwm theme names used by each profile.
 
 Detection is currently based on the active GTK theme. If the configured dark GTK theme matches `/Net/ThemeName`, the plugin reports `Dark`; otherwise it reports `Light`.
-
-## Roadmap
-
-- Validate configured theme names before applying them
-- Optional custom plugin icon instead of the generic theme icon
-- Optional warm-color backend for a third `Dark + Warm` mode
-- Cleaner release packaging and CI for public hosting
-
-## Publishing Notes
-
-Before proposing the project upstream, it still needs:
-
-- A stable public repository URL
-- Real issue tracker / homepage metadata in `meson.build`
-- A custom icon and screenshots
-- Broader testing across Xfce versions and distributions
